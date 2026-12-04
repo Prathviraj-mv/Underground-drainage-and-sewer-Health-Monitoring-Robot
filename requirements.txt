@@ -1,0 +1,9 @@
+pyserial>=3.5,<4
+opencv-python>=4.10,<5
+pygame>=2.6,<3
+transformers>=4.44,<5
+safetensors>=0.4
+torch>=2.4
+torchvision>=0.19
+Pillow>=10
+ultralytics>=8,<9
